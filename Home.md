@@ -1,7 +1,7 @@
 Welcome to the nr_fsa2 wiki!
 
 Team availability:
-* Conrad 9AM - 6PM
+* Conrad 9:30AM - 6PM
 * Anne-Marie 6AM - 4PM
 * Derek 9AM - 6PM
 * Kevin All over the map (8AM - 7PM)
