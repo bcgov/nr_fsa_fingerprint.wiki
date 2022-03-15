@@ -8,6 +8,6 @@ Team availability:
 * Pete 8AM - 5PM
 * Richard 8AM - 6PM
 
-Team agreement: meetings between 9 and 4
+Team agreement: meetings between 9:30 and 4
 
 
