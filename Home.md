@@ -6,7 +6,7 @@ Team availability:
 * Derek 9AM - 6PM
 * Kevin All over the map (8AM - 7PM)
 * Pete 8AM - 5PM
-* Richard 8AM - 6PM
+* Richard 8:30AM - 6PM
 
 Team agreement: meetings between 9:30 and 4
 
