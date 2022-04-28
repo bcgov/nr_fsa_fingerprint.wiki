@@ -11,6 +11,7 @@ Team availability:
 Team agreement: meetings between 9:30 and 4
 
 NRIDS Confluence page: https://apps.nrs.gov.bc.ca/int/confluence/x/dxAtBw
+
 NRIDS Jira project: https://apps.nrs.gov.bc.ca/int/jira/projects/FSAST1/summary
 
 
