@@ -2,12 +2,15 @@ Welcome to the nr_fsa2 wiki!
 
 Team availability:
 * Conrad 9:30AM - 6PM
-* Anne-Marie 6AM - 4PM
-* Derek 9AM - 6PM
+* Anne-Marie 6AM - 4PM (except Fridays)
+* Derek 9AM - 6PM (Flex: non-pay week Mondays)
 * Kevin All over the map (8AM - 7PM)
-* Pete 8AM - 5PM
+* Pete 8AM - 5PM (Flex: non-pay week Mondays)
 * Richard 8:30AM - 6PM
 
 Team agreement: meetings between 9:30 and 4
+
+NRIDS Confluence page: https://apps.nrs.gov.bc.ca/int/confluence/x/dxAtBw
+NRIDS Jira project: https://apps.nrs.gov.bc.ca/int/jira/projects/FSAST1/summary
 
 
