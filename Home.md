@@ -1,4 +1,4 @@
-Welcome to the nr_fsa2 wiki!
+Welcome to the Fingerprint Team wiki!
 
 Team availability:
 * Conrad 9:30AM - 6PM
