@@ -10,9 +10,9 @@ Team availability:
 
 **Team agreements:** 
 
-*Meetings generally between 9:30 and 4
+* Meetings generally between 9:30 and 4
 
-*Brach naming - name branches to match Github issue description
+* Branch naming - name branches to match Github issue description
 
 
 NRIDS Confluence page: https://apps.nrs.gov.bc.ca/int/confluence/x/dxAtBw
