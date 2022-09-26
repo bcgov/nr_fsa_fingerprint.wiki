@@ -9,6 +9,7 @@ Team availability:
 * Richard 8:30AM - 6PM
 
 **Team agreements:** 
+
 *Meetings generally between 9:30 and 4
 
 *Brach naming - name branches to match Github issue description
