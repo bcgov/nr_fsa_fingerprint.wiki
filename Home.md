@@ -8,7 +8,11 @@ Team availability:
 * Pete 8AM - 5PM (Flex: non-pay week Mondays)
 * Richard 8:30AM - 6PM
 
-Team agreement: meetings between 9:30 and 4
+**Team agreements:** 
+*Meetings generally between 9:30 and 4
+
+*Brach naming - name branches to match Github issue description
+
 
 NRIDS Confluence page: https://apps.nrs.gov.bc.ca/int/confluence/x/dxAtBw
 
