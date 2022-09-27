@@ -17,6 +17,7 @@ Vacation schedule at https://apps.nrs.gov.bc.ca/int/confluence/display/FSAST1
 * Branch naming - name branches to match Github issue description ie: 'feat/issuenumber-shortdesc'
 
 --also: conventional commits (https://www.conventionalcommits.org/en/v1.0.0/#specification) and squash-commit
+--connect PR's to issue when creating PR
 
 
 NRIDS Confluence page: https://apps.nrs.gov.bc.ca/int/confluence/x/dxAtBw
