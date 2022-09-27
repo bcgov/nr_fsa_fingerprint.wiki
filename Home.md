@@ -16,7 +16,7 @@ Vacation schedule at https://apps.nrs.gov.bc.ca/int/confluence/display/FSAST1
 
 * Branch naming - name branches to match Github issue (number and abbreviated description) ie: 'feat/issuenumber-shortdesc'
 
-* Use Conventional Commit Convention (https://www.conventionalcommits.org/en/v1.0.0/#specification) and squash-commit 
+* Use Conventional Commit specification (https://www.conventionalcommits.org/en/v1.0.0/#specification) and squash-commit 
 
 * connect PR's to issue when creating PR
 
