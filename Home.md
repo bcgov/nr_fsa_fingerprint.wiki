@@ -2,11 +2,9 @@ Welcome to the Fingerprint Team wiki!
 
 ****Team availability:****
 * Conrad 9:30AM - 6PM
-* Anne-Marie 6AM - 4PM (except Fridays)
-* Derek 9AM - 6PM (Flex: non-pay week Mondays)
-* Kevin All over the map (8AM - 7PM)
+
 * Pete 8AM - 5PM (Flex: non-pay week Mondays)
-* Richard 8:30AM - 6PM
+
 
 Vacation schedule at https://apps.nrs.gov.bc.ca/int/confluence/display/FSAST1
 
